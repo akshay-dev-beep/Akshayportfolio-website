@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AKSHAY DEV Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <header>
+
+        <nav>
+
+            <h1>AKSHAY DEV</h1>
+
+            <ul>
+
+                <li><a href="#home">Home</a></li>
+
+                <li><a href="#about">About</a></li>
+
+                <li><a href="#projects">Projects</a></li>
+
+                <li><a href="#contact">Contact</a></li>
+
+            </ul>
+
+            <button id="theme-toggle">🌙</button>
+
+        </nav>
+
+    </header>
+
+    <!-- HERO SECTION -->
+
+    <section id="home" class="hero">
+
+       <img src="images/profile.jpeg" class="profile-img">
+        <h2>Hello, I'm AKSHAY DEV</h2>
+
+        <p id="typing"></p>
+
+        <a href="AKSHAY-DEV-Resume.pdf"
+download
+class="btn">
+
+    ⬇ Download Resume
+
+</a>
+
+        <a href="https://github.com/" class="btn">
+            GitHub
+        </a>
+
+    </section>
+
+    <!-- ABOUT -->
+
+    <section id="skills">
+        <section id="home" class="hero">
+            
+            <h2 class="section-title">Skills</h2>
+
+    <div class="skills-container">
+
+        <div class="skill-card">HTML</div>
+
+        <div class="skill-card">CSS</div>
+
+        <div class="skill-card">JavaScript</div>
+
+        <div class="skill-card">Flutter</div>
+
+        <div class="skill-card">Firebase</div>
+
+        <div class="skill-card">GitHub</div>
+
+        <div id="particles-js"></div>
+
+    </div>
+
+</section>
+        
+    
+    <p>
+        Hello! I'm AKSHAY DEV, a passionate Flutter and Web Developer who loves 
+        turning ideas into modern digital experiences. I specialize in building 
+        responsive websites, mobile applications, and interactive user interfaces 
+        with clean and efficient code.
+
+        My goal is to create applications that are not only visually attractive 
+        but also fast, functional, and user-friendly. I enjoy learning new 
+        technologies, solving problems, and continuously improving my development skills.
+    </p>
+
+</section>
+
+    <!-- PROJECTS -->
+
+    <section id="projects">
+
+    <h2 class="section-title">Projects</h2>
+
+    <div class="projects-container">
+
+        <!-- PROJECT CARD -->
+
+        <div class="project-card" onclick="openPopup()">
+
+            <img src="https://via.placeholder.com/500x300">
+
+            <h3>Incident Reporting App</h3>
+
+            <p>Flutter + Firebase</p>
+
+        </div>
+
+    </div>
+    
+    <!-- PROJECT POPUP -->
+
+<div id="popup">
+
+    <div class="popup-content">
+
+        <span class="close-btn" onclick="closePopup()">
+            &times;
+        </span>
+
+        <h2>Incident Reporting App</h2>
+
+        <p>
+            This application helps users report incidents
+            with live location tracking and notifications.
+        </p>
+
+        <a href="#" class="btn">
+            View Project
+        </a>
+
+    </div>
+
+</div>
+
+</section>
+
+<section id="timeline">
+
+    <h2 class="section-title">My Journey</h2>
+
+    <div class="timeline">
+
+        <div class="timeline-item">
+
+            <div class="timeline-content">
+
+                <h3>2023</h3>
+
+                <p>
+                    Started learning Web Development
+                    and programming fundamentals.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="timeline-item">
+
+            <div class="timeline-content">
+
+                <h3>2024</h3>
+
+                <p>
+                    Built Flutter applications and
+                    Firebase projects.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="timeline-item">
+
+            <div class="timeline-content">
+
+                <h3>2025</h3>
+
+                <p>
+                    Developed modern portfolio websites
+                    and full-stack projects.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section id="github">
+
+    <h2 class="section-title">GitHub Stats</h2>
+
+    <div class="github-container">
+
+        <img
+        src="https://github-readme-stats.vercel.app/api?username=akshay-dev-beep&show_icons=true&theme=tokyonight">
+
+        <img
+        src="https://github-readme-streak-stats.herokuapp.com/?user=akshay-dev-beep&theme=tokyonight">
+
+    </div>
+
+</section>
+
+
+    <!-- CONTACT -->
+<section id="contact">
+
+    <h2 class="section-title">Contact Me</h2>
+
+    <div class="contact-container">
+
+        <form class="contact-form">
+
+            <input type="text"
+            placeholder="Your Name"
+            required>
+
+            <input type="email"
+            placeholder="Your Email"
+            required>
+
+            <textarea
+            placeholder="Your Message"
+            rows="6"
+            required></textarea>
+
+            <button type="submit" class="btn">
+                Send Message
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+    
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
